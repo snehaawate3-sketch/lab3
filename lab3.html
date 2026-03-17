@@ -1,0 +1,235 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <style>
+        h2{
+            background-color: blue;
+            font-style: italic;
+            text-align: center;
+            color: white;
+            padding: 10px;
+        }
+
+        h4{
+            color: red;
+            font-style: italic;
+            padding: 10px;
+        }
+
+        /* FIX: correct selector */
+        input[type="submit"]{
+            background-color: green;
+            color: white;
+            font-size: larger;
+            padding: 10px;
+        }
+
+        /* FIX: apply to text inputs */
+        input[type="text"], input[type="email"]{
+            padding: 8px;
+            color: blueviolet;
+            border: 1px solid gray;
+        }
+
+        select{
+            padding: 8px;
+            background-color: lightyellow;
+        }
+
+        input[type="radio"]{
+            accent-color: blue;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <input type="text" name="name"> Name
+        <br><br>
+
+        <input type="text"> SRN
+        <br><br>
+
+
+        <label style="color:red; font-style:italic;">Dept</label>
+
+       <select>
+       <option>CS</option>
+       <option>EC</option>
+       <option>EEE</option>
+       <option>BME</option>
+     </select>
+
+        <br><br>
+
+        <input type="email"> Email
+        <br><br>
+
+        <input type="text"> sem
+        <br>
+
+        <input type="radio" name="sem">1st<br>
+        <input type="radio" name="sem">2nd<br>
+        <input type="radio" name="sem">3rd<br>
+        <input type="radio" name="sem">4th<br>
+        <input type="radio" name="sem">5th<br>
+        <input type="radio" name="sem">6th<br>
+        <input type="radio" name="sem">7th<br>
+        <input type="radio" name="sem">8th
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <style>
+        body{
+            background-color: #f0f8ff;
+        }
+
+   
+         h2{
+    max-width: 600px;
+    font-style: italic;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin: 0 auto;   
+} 
+        h4{
+            color: red;
+            font-style: italic;
+            padding: 10px;
+        }
+
+        label{
+            color: rgb(11, 0, 0);
+            font-style: normal;
+        }
+
+        input[type="submit"]{
+            background-color: green;
+            color: white;
+            font-size: larger;
+            padding: 10px;
+            border: none;
+        }
+
+        input[type="text"], input[type="email"]{
+            padding: 8px;
+            color: rgb(43, 226, 226);
+            border: 1px solid gray;
+            background-color: #fffacd;
+        }
+
+        select{
+            padding: 8px;
+            background-color: lightyellow;
+            color: darkblue;
+        }
+
+        input[type="radio"]{
+            accent-color: blue;
+        }
+        form{
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #436401;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <form 
+    action="thankyou.html" method="get" target="_blank" autocomplete="on" novalidate>
+       <h2>Student Registration Form</h2>
+       <br>
+        Name:  <input type="text" name="name"> <span style="color:darkblue;"></span>
+        <br><br>
+
+        SRN: <input type="text"> <span style="color:darkblue;"></span>
+        <br><br>
+
+        <label>Dept:</label>
+
+        <select>
+            <option>CS</option>
+            <option>EC</option>
+            <option>EEE</option>
+            <option>BME</option>
+        </select>
+
+        <br><br>
+
+        Email:  <input type="email"> <span style="color:darkblue;"></span>
+        <br><br>
+
+        
+        <br>
+          <label>Sem:</label>
+          <br>
+        <input type="radio" name="sem">1st<br>
+        <input type="radio" name="sem">2nd<br>
+        <input type="radio" name="sem">3rd<br>
+        <input type="radio" name="sem">4th<br>
+        <input type="radio" name="sem">5th<br>
+        <input type="radio" name="sem">6th<br>
+        <input type="radio" name="sem">7th<br>
+        <input type="radio" name="sem">8th
+
+        <br><br>
+             <label>Hobbies:</label>
+             <br>
+        <input type="checkbox">reading
+        <br>
+        <input type="checkbox">sports
+        <br>
+        <input type="checkbox">music
+        <br>
+        <input type="checkbox">traveling
+        <br><br>
+        <label>Gender:</label>
+        <br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br>
+        <br>
+        <label>Feedback:</label>
+        <br>
+        <textarea name="message" rows="4" cols="30" placeholder="feedback"></textarea>
+        <br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="clear">
+
+
+    </form>
+
+
+</body>
+</html>
